@@ -1,3 +1,8 @@
+"""
+Use the command: (fastmcp run main.py --host 0.0.0.0 --transport http --port 8000) to run the server.
+
+"""
+
 from fastmcp import FastMCP
 import os
 import random, json
